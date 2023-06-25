@@ -4,9 +4,9 @@ coming soon ...
 ## via Git
 Clone repository into your project:
 ```bash
-git clone ...
+git clone https://github.com/mohammadali-arjomand/singlightjs.git
 ```
 # via CDN
 coming soon ...
 # via Local file
-[Download this file](...)
+[Download this file](https://github.com/mohammadali-arjomand/singlightjs/blob/master/scripts/singlight.min.js)
