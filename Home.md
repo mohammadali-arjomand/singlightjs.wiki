@@ -1,1 +1,3 @@
-Welcome to the singlightjs wiki!
+Welcome to the SinglightJs documentation!
+
+Get started by[clicking here](https://github.com/mohammadali-arjomand/singlightjs/wiki/Installation)
