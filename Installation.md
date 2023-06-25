@@ -9,7 +9,7 @@ Clone repository into your project:
 ```bash
 git clone https://github.com/mohammadali-arjomand/singlightjs.git
 ```
-# via CDN
+## via CDN
 Use this CDN:
 ```html
 <script src="https://unpkg.com/@mohammadali-arjomand/singlightjs@2.0.0/scripts/singlight.min.js"></script>
