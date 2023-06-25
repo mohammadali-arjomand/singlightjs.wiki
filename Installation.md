@@ -8,5 +8,5 @@ git clone https://github.com/mohammadali-arjomand/singlightjs.git
 ```
 # via CDN
 coming soon ...
-# via Local file
+# via Local files
 [Download this file](https://github.com/mohammadali-arjomand/singlightjs/archive/refs/heads/master.zip)
