@@ -1,12 +1,18 @@
 Choose any of the installation methods you want:
 ## via NPM
-coming soon ...
+Install SinglightJs in your project:
+```bash
+npm i @mohammadali-arjomand/singlightjs
+```
 ## via Git
 Clone repository into your project:
 ```bash
 git clone https://github.com/mohammadali-arjomand/singlightjs.git
 ```
 # via CDN
-coming soon ...
+Use this CDN:
+```html
+<script src="https://unpkg.com/@mohammadali-arjomand/singlightjs@2.0.0/scripts/singlight.min.js"></script>
+```
 # via Local files
 [Download this file](https://github.com/mohammadali-arjomand/singlightjs/archive/refs/heads/master.zip)
