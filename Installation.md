@@ -1,4 +1,3 @@
-# Installation
 Choose any of the installation methods you want:
 ## via NPM
 coming soon ...
