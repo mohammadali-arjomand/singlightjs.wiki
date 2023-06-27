@@ -16,3 +16,5 @@ Use this CDN:
 ```
 ## via Local files
 [Download this file](https://github.com/mohammadali-arjomand/singlightjs/archive/refs/heads/master.zip)
+
+[Quick Start >](https://github.com/mohammadali-arjomand/singlightjs/wiki/Quick-Start)
