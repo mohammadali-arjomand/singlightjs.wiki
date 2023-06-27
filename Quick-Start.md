@@ -96,4 +96,4 @@ Now, import `app.js` in `index.html`
 </body>
 </html>
 ```
-[Go Routes >]()
+[Go Routes >](https://github.com/mohammadali-arjomand/singlightjs/wiki/Routes)
