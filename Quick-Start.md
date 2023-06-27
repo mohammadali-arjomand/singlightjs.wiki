@@ -22,7 +22,7 @@ and add a dynamic element for SinglightJs in your page
 </body>
 </html>
 ```
-Now create your `app.js` and mount dynamic element
+Now create your `app.js` and mount on dynamic element
 ```js
 import { Singlight } from "https://unpkg.com/@mohammadali-arjomand/singlightjs@3.0.0/scripts/singlight.min.js";
 
