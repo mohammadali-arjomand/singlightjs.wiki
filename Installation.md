@@ -12,7 +12,7 @@ git clone https://github.com/mohammadali-arjomand/singlightjs.git
 ## via CDN
 Use this CDN:
 ```html
-<script src="https://unpkg.com/@mohammadali-arjomand/singlightjs@2.0.0/scripts/singlight.min.js"></script>
+<script src="https://unpkg.com/@mohammadali-arjomand/singlightjs@3.0.0/scripts/singlight.min.js"></script>
 ```
 ## via Local files
 [Download this file](https://github.com/mohammadali-arjomand/singlightjs/archive/refs/heads/master.zip)
