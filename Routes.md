@@ -89,4 +89,4 @@ class MyApp extends Singlight {
 }
 new MyApp().mount("#app");
 ```
-[Go Controllers >]()
+[Go Controllers >](https://github.com/mohammadali-arjomand/singlightjs/wiki/Controllers)
