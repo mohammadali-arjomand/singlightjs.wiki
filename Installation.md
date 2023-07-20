@@ -14,4 +14,4 @@ import {} from "https://unpkg.com/@mohammadali-arjomand/singlightjs@4.5.2/script
 ```
 
 ## via Local File
-[Download Zip](https://github.com/mohammadali-arjomand/singlightjs/archive/refs/tags/v4.0.0.zip)
+[Download Zip](https://github.com/mohammadali-arjomand/singlightjs/archive/refs/tags/v4.5.2.zip)
