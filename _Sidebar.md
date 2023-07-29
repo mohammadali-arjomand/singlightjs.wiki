@@ -10,3 +10,7 @@
         - [Apache](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#apache)
         - [Nginx](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#nginx)
 - [Accessors](https://github.com/mohammadali-arjomand/singlightjs/wiki/Accessors)
+- [Pages](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages)
+    - [Template Method](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages#template-method)
+    - [Setup Method](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages#setup-method)
+    - [Route Parameters](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages#route-parameters)
