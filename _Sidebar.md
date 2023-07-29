@@ -9,3 +9,4 @@
     - [Server Cofiguration](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#server-configuration)
         - [Apache](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#apache)
         - [Nginx](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#nginx)
+- [Accessors](https://github.com/mohammadali-arjomand/singlightjs/wiki/Accessors)
