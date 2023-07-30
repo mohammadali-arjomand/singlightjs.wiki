@@ -4,7 +4,7 @@
 
 Singlight is a light-weight, open-source, free, powerful and easy-to-use Javascript library for creating SPAs
 
-> **IMPORTANT NOTICE** This documentation for latest version, if you using old versions, many codes may don't working. [What is latest version?](https://github.com/mohammadali-arjomand/singlightjs/releases)
+> **IMPORTANT NOTICE** This documentation is for latest version, if you are using old versions, many codes may don't working. [What is latest version?](https://github.com/mohammadali-arjomand/singlightjs/releases)
 
 # Installation
 You can install SinglightJs via npm by this command
