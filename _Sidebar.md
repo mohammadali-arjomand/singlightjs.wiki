@@ -1,5 +1,4 @@
 - [Home](https://github.com/mohammadali-arjomand/singlightjs/wiki)
-    - [Installation](https://github.com/mohammadali-arjomand/singlightjs/wiki#installation)
 - [Quick Start](https://github.com/mohammadali-arjomand/singlightjs/wiki/Quick-Start)
 - [Router](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router)
     - [Add Route](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#add-route)
