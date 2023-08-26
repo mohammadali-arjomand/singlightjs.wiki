@@ -1,11 +1,9 @@
-For using pages, you must import `Page` class
-```js
-import { Page } from "singlight.min.js";
+You can create a page via `singlighter`
+```bash
+node singlighter make:page HomePage
 ```
-Then create a class and extends of `Page` class
-```js
-class HomePage extends Page {}
-```
+Pages will creating in `~/Scripts/Pages`
+
 # Template Method
 `template` is a required method in every pages. In `template` you must return HTML codes as string
 ```js
