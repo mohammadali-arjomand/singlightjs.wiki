@@ -24,5 +24,10 @@ Then pass accessor to route
 router.addRoute("/", HomePage, null, UserAgentAccessor);
 ```
 
+# MultiAccessors
+For using MultiAccessors, write like this syntax
+```js
+router.addRoute("/", HomePage, null, () => UserAgentAccessor && IpAccessor);
+```
 
 > **IMPORTANT** SinglightJs is a front-end framework and accessors working on front-end, so **DON'T** use SinglightJs-Accessors for very important things
