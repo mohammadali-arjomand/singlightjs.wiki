@@ -25,7 +25,7 @@ router.addRoute("/", HomePage, null, UserAgentAccessor);
 ```
 
 # MultiAccessors
-For using MultiAccessors, write like this syntax
+For using MultiAccessors, write code like this syntax
 ```js
 router.addRoute("/", HomePage, null, () => UserAgentAccessor && IpAccessor);
 ```
