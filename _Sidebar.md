@@ -7,6 +7,7 @@
     - [Route Groups](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#route-groups)
     - [Custom Errors](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#custom-errors)
 - [Accessors](https://github.com/mohammadali-arjomand/singlightjs/wiki/Accessors)
+    - [MultiAccessors](https://github.com/mohammadali-arjomand/singlightjs/wiki/Accessors#multiaccessors)
 - [Pages](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages)
     - [Template Method](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages#template-method)
     - [Setup Method](https://github.com/mohammadali-arjomand/singlightjs/wiki/Pages#setup-method)
