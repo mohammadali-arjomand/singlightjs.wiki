@@ -37,3 +37,4 @@
         - [Route Name](https://github.com/mohammadali-arjomand/singlightjs/wiki/Template-Builder#route-name)
     - [Back](https://github.com/mohammadali-arjomand/singlightjs/wiki/Template-Builder#back)
 - [Components](https://github.com/mohammadali-arjomand/singlightjs/wiki/Components)
+- [Hooks](https://github.com/mohammadali-arjomand/singlightjs/wiki/Hooks)
