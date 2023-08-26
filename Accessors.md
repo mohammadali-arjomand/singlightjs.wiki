@@ -1,15 +1,28 @@
 Accessors are checker for access to routes
 
-For use it pass a closure (arrow function) or function to 4th `addRoute` argument
-```js
-router.addRoute("/", HomePage, null, () => {});
+First, make a accessor via `singlighter`
+```bash
+node singlighter make:accessor UserAgentAccessor
 ```
+All accessors is in `~/Scripts/Accessors`, so `UserAgentAccessor` is in `~/Scripts/Accessors/UserAgentAccessor.js`
+
 If accessor return `true`, SinglightJs will routing user to the page, but if return `false`, user get `403 Error`
 
-For example
+For example, i want create a accessor to check user agent, if contains `Chrome` can access and if not, get `403 Error`
 ```js
-router.addRoute("/", HomePage, null, () => { return navigator.userAgent.includes("Chrome") ? true : false });
+export default function UserAgentAccessor() {
+   return navigator.userAgent.includes("Chrome");
+}
 ```
-In this example, users only with chrome browser access to Home page
 
-> **IMPORTANT** SinglightJs is a front-end framework and accessors working on front-end, so **DON'T** use SinglightJs-Accessors for high-secure things
+Now i need to register accessor in route, import accessor in `~/Scripts/Router.js`
+```js
+import UserAgentAccessor from './Accessors/UserAgentAccessor.js';
+```
+Then pass accessor to route
+```js
+router.addRoute("/", HomePage, null, UserAgentAccessor);
+```
+
+
+> **IMPORTANT** SinglightJs is a front-end framework and accessors working on front-end, so **DON'T** use SinglightJs-Accessors for very important things
