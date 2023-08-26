@@ -1,13 +1,6 @@
 SinglightJs has a simple and powerful router
 
-For start using SinglightJs-Router import `Router` class
-```js
-import { Router } from "singlight.min.js";
-```
-And create a new instance of than
-```js
-const router = new Router();
-```
+All routes, is in `~/Scripts/Router.js` file
 
 # Add Route
 It's a super-easy method! you only must pass a url and a page
@@ -62,35 +55,3 @@ With `addRouteError` you can create custom 404 and 403 error pages
 router.addRouteError(404, NotFoundPage);
 router.addRouteError(403, ForbiddenPage);
 ```
-
-# Server Configuration
-For better working router, you must config your web server
-
-We was create it for `Apache` and `Nginx`
-
-### Apache
-Add this code to `.htaccess` file
-```xml
-<IfModule mod_negotiation.c>
-  Options -MultiViews
-</IfModule>
-
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteBase /
-  RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
-</IfModule>
-```
-
-### Nginx
-Add this code to `nginx.conf` file
-```nginx
-location / {
-  try_files $uri $uri/ /index.html;
-}
-```
-
-> **NOTE** other web servers configuration will adding
