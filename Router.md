@@ -39,11 +39,11 @@ The first argument of `addRouteGroup` is the prefix and second argument is a clo
 
 ```js
 router.addRouteGroup("/posts", (router) => {
-    router.addRoute("/", PostsIndexPage);
-    router.addRoute("/{id}", PostShowPage);
-    router.addRoute("/create", PostCreatePage);
-    router.addRoute("/{id}/edit", PostEditPage);
-    router.addRoute("/{id}/destroy", PostDestroyPage);
+    router.addRoute("/", PostsIndexPage); // /posts
+    router.addRoute("/{id}", PostShowPage); // /posts/{id}
+    router.addRoute("/create", PostCreatePage); // /posts/create
+    router.addRoute("/{id}/edit", PostEditPage); // /posts/{id}/edit
+    router.addRoute("/{id}/destroy", PostDestroyPage); // /posts/{id}/destroy
     return router;
 });
 ```
