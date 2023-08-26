@@ -1,63 +1,46 @@
-For start, import `Singlight`, `Router` and `Page`
-```js
-import { Singlight, Router, Page } from "singlight.min.js";
+For start, use `singlighter` to create a new project
+```bash
+npx singlighter@latest new YOUR_PROJECT_NAME
 ```
-Creare a page
-```js
-class HomePage extends Page {}
+For example
+```bash
+npx singlighter@latest new blog
 ```
-And create a `template` method on page (it's required)
-```js
-class HomePage extends Page {
-    template() {
-        return "<h1>Hello, Singlight</h1>";
-    }
-}
+This command will creating a directory like it
 ```
-You must return a html code as string in `template` method
-
-Now create a new instance of `Router`
-```js
-const router = new Router();
+blog
+├── Scripts
+│   ├── Accessors
+│   ├── Components
+│   ├── Hooks
+│   │   └── Fisher.js
+│   ├── Pages
+│   │   └── HomePage.js
+│   ├── App.js
+│   ├── Router.js
+│   └── Singlight.js
+├── Styles
+│   └── main.css
+├── index.html
+├── nginx.conf
+├── singlighter
+└── .htaccess
 ```
-And add a route by `addRoute` method
-```js
-router.addRoute("/", HomePage);
-```
-You must pass route url in first argument and a page class in second argument
-
-Now create a new instance of `Singlight` class
-```js
-const app = new Singlight();
-```
-Set router
-```js
-app.router(router);
-```
-Set a element to mount singlight on than
-```js
-app.mount("#app");
-```
-And start your SPA!
-```js
-app.start();
+Now change your directory
+```bash
+cd blog
 ```
 
-Output is it
-```js
-import { Singlight, Router, Page } from "singlight.min.js";
+# Serving App
+For serving SinglightJs app, you need to use `node` and singlighter
+```bash
+node singlighter serve
+```
+This command will creating a server on your localhost and port 8000
 
-class HomePage extends Page {
-    template() {
-        return "<h1>Hello, Singlight</h1>";
-    }
-}
+If port 8000 is busy, `singlighter` tries to serve app on port 8001, if port 8001 is busy, tries to serve on port 8002, ...
 
-const router = new Router();
-router.addRoute("/", HomePage);
-
-const app = new Singlight();
-app.router(router);
-app.mount("#app");
-app.start();
+And you can set a custom port for serving
+```bash
+node singlighter serve 3000 # App will serving on port 3000
 ```
