@@ -1,5 +1,6 @@
 - [Home](https://github.com/mohammadali-arjomand/singlightjs/wiki)
 - [Quick Start](https://github.com/mohammadali-arjomand/singlightjs/wiki/Quick-Start)
+    - [Serving App](https://github.com/mohammadali-arjomand/singlightjs/wiki/Quick-Start#Serving-App)
 - [Router](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router)
     - [Add Route](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#add-route)
     - [Set Root](https://github.com/mohammadali-arjomand/singlightjs/wiki/Router#set-root)
