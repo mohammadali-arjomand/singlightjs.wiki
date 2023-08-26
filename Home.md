@@ -4,6 +4,6 @@
 
 Singlight is a light-weight, open-source, free, powerful and easy-to-use Javascript library for creating SPAs
 
-[Quick Start](https://github.com/mohammadali-arjomand/singlightjs/wiki/Quick-Start)
+[<button>Quick Start</button>](https://github.com/mohammadali-arjomand/singlightjs/wiki/Quick-Start)
 
 > **IMPORTANT NOTICE** This documentation is for latest version, if you are using old versions, many codes may don't working. [What is latest version?](https://github.com/mohammadali-arjomand/singlightjs/releases)
