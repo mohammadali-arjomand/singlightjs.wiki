@@ -33,12 +33,12 @@ router.setRoot("/directory/nested");
 > **NOTICE** `setRoot` must be before every `addRoute`
 
 # Route Groups
-When you have a many routes like `/posts`, `/posts/{id}`, `/posts/create`, `/posts/{id}/edit`, `/posts/{id}/destroy` and ... you can use Route groups
+When you have a many routes like `/posts`, `/posts/{id}`, `/posts/create`, `/posts/{id}/edit`, `/posts/{id}/destroy`, etc. you can use Route groups
 
 The first argument of `addRouteGroup` is the prefix and second argument is a closure (arrow function) to contains `addRoute`
 
 ```js
-router.addRouteGroup("/posts", (router) => {
+router.addRouteGroup("/posts", router => {
     router.addRoute("/", PostsIndexPage); // -> /posts
     router.addRoute("/{id}", PostShowPage); // -> /posts/{id}
     router.addRoute("/create", PostCreatePage); // -> /posts/create
