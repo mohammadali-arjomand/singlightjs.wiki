@@ -21,7 +21,7 @@ class HomePage extends Page {
 ```
 
 # URL
-This helper create a url from route name and than parameters
+This helper create a url from route name and that's parameters
 ```js
 class HomePage extends Page {
     setup() {
@@ -37,7 +37,7 @@ For example, if you want set this HTML code as `template`
 ```html
 <h1>Hello, SinglightJs</h1>
 ```
-Classic method is write it as plain text in `template`
+A method is write it as plain text in `template`
 ```js
 class HomePage extends Page {
     template() {
@@ -45,7 +45,7 @@ class HomePage extends Page {
     }
 }
 ```
-But modern method is write it as HTML to DOM and load it by id with `load` helper
+But you can write it as HTML to DOM and load it by id with `load` helper
 ```html
 <template id="home">
     <h1>Hello, SinglightJs</h1>
@@ -60,7 +60,7 @@ class HomePage extends Page {
 ```
 
 # Refresh
-This helper refresh the page, like when value of Reactive variable will changed
+This helper refresh the page (Don't reload browser, render page again)
 ```js
 class HomePage extends Page {
     setup() {
@@ -68,7 +68,7 @@ class HomePage extends Page {
     }
 }
 ```
-When you refresh the page, `setup` don't run agian
+When you refresh the page, `setup` don't run again
 
 # Title
 This helper will change document title
@@ -183,7 +183,7 @@ This ↑↑↑ code in JavaScript will creating this ↓↓↓ code in HTML
 This helper is a simple token manager, it's working with `localStorage` and has 4 method to working
 
 ## Set
-For set (or override) a token you, must use `this.token.set`
+For set (or override) a token you, can use `this.token.set`
 ```js
 class HomePage extends Page {
     setup() {
@@ -193,7 +193,7 @@ class HomePage extends Page {
 ```
 
 ## Get
-For read and get token, you must use `this.token.get`
+For read and get token, you can use `this.token.get`
 ```js
 class HomePage extends Page {
     setup() {
@@ -203,7 +203,7 @@ class HomePage extends Page {
 ```
 
 ## Check
-For check to token is exists or not, you must use `this.token.check`
+For check to token is exists or not, you can use `this.token.check`
 ```js
 class HomePage extends Page {
     setup() {
@@ -213,7 +213,7 @@ class HomePage extends Page {
 ```
 
 ## Remove
-For remove token, you must use `this.token.remove`
+For remove token, you can use `this.token.remove`
 ```js
 class HomePage extends Page {
     setup() {
