@@ -24,10 +24,10 @@ blog
 │   └── Singlight.js
 ├── Styles
 │   └── main.css
+├── .htaccess
 ├── index.html
 ├── nginx.conf
-├── singlighter
-└── .htaccess
+└── singlighter
 ```
 Now change your directory
 ```bash
