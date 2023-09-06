@@ -19,3 +19,5 @@ export default {
     beforeMount
 };
 ```
+
+> **NOTE** This object will import in `App.js` on line `3` and pass to `Singlight.hooks` on line `7`
