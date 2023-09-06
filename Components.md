@@ -7,7 +7,7 @@ node singlighter make:component Header # or HeaderComponent
 ```
 Components will create in `./Scripts/Components`
 
-Function's return value is your component
+Function's return value, is your component
 ```js
 export default function Header() {
     return `
@@ -79,7 +79,7 @@ Then get slot in the component
 export default function Header() {
     return `
         <nav>
-            <h1>${this.title}</h1>
+            <h1>Blog</h1>
             <ul>${this.slot}</ul>
         </nav>
     `;
@@ -102,7 +102,7 @@ Then get other slots with `name` value
 export default function Header() {
     return `
         <nav>
-            <h1>${this.title}</h1>
+            <h1>Blog</h1>
             <ul>${this.slot}</ul>
             <hr>
             <ul class="dropdown-container">${this.dropdown}</ul>
