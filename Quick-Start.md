@@ -1,3 +1,6 @@
+Here is everything to you need for start a project
+
+# Create Project
 For start, use `singlighter` to create a new project
 ```bash
 npx singlighter@latest new YOUR_PROJECT_NAME
@@ -29,6 +32,18 @@ blog
 Now change your directory
 ```bash
 cd blog
+```
+
+# Editor Setup
+SinglightJs use string for create templates and components. PHP Storm Support (and highlight) this syntax but Visual Studio Don't
+
+If you need to highlight HTML code in backtick, install [es6-string-html](https://marketplace.visualstudio.com/items?itemName=Tobermory.es6-string-html) extension on Visual Studio Code and write `/*html*/` before backtick
+```js
+template() {
+    return /*html*/`
+        <h1>Hi there!</h1>
+    `;
+}
 ```
 
 # Serving App
