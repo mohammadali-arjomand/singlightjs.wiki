@@ -22,7 +22,7 @@ And you can set names for routes
 ```js
 router.addRouter("/", HomePage, "home");
 router.addRouter("/posts", PostsIndexPage, "posts.index");
-router.addRouter("/posts/{id}", PostShowPage, "post.show");
+router.addRouter("/posts/{id}", PostShowPage, "posts.show");
 ```
 
 # Set Root
