@@ -47,7 +47,7 @@ template() {
 ```
 
 # Serving App
-For serving SinglightJs app, you need to use `node` and singlighter
+For serving SinglightJs app, you need to use `node` and `singlighter`
 ```bash
 node singlighter serve
 ```
