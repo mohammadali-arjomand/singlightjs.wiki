@@ -11,8 +11,6 @@ For show variables you must use `{{ ... }}` syntax.
 For add conditions, you must use `sl-if` as a tag attribute
 ```html
 <p sl-if="1 == 1.0">Condition is true!</p>
-```
-```html
 <p sl-if="this.age >= 18">Condition is true!</p>
 ```
 
@@ -22,8 +20,6 @@ Display is same if, difference is that, in if, when condition is `false`, tag wi
 For add it, use `sl-display` like `sl-if`
 ```html
 <p sl-display="1 == 1.0">Condition is true!</p>
-```
-```html
 <p sl-display="this.age >= 18">Condition is true!</p>
 ```
 
@@ -37,7 +33,7 @@ For add loops, you must use `sl-for` as a tag attribute
 And you can use `key : value` syntax for get index of object and value
 ```html
 <ul>
-    <li sl-for="number : item of this.list">{{ this.number - this.item }}</li>
+    <li sl-for="number : item of this.list">{{ this.number }} - {{ this.item }}</li>
 </ul>
 ```
 
@@ -58,7 +54,7 @@ For add a event you must use `sl-on` as a tag attribute by `sl-on="EVENT:CODE"` 
 ```
 
 # Route
-For add a route link you must use `sl-route` as a tag attribute. You have 2 methods to use `sl-event`
+For add a route link you must use `sl-route` as a tag attribute. You have 2 methods to use `sl-route`
 ## Route URL
 It's super-easy! just write url!
 ```html
