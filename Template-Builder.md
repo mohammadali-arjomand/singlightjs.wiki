@@ -52,9 +52,9 @@ Template must used as a tag attribute, it's very like `this.load` helper. by usi
 ```
 
 # Event (on)
-For add a event you must use `sl-on` as a tag attribute by `sl-on="EVENT-NAME:EVENT-HANDLER"` syntax
+For add a event you must use `sl-on` as a tag attribute by `sl-on="EVENT:CODE"` syntax
 ```html
-<button sl-on="click:showAlert">Show Alert</button>
+<button sl-on="click:alert('hi there!')">Show Alert</button>
 ```
 
 # Route
