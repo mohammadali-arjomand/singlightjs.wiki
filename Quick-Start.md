@@ -35,7 +35,7 @@ cd blog
 ```
 
 # Editor Setup
-SinglightJs use string for create templates and components. PHP Storm Support (and highlight) this syntax but Visual Studio Don't
+SinglightJs use string for create templates and components. PHP Storm Support (and highlight) this syntax but Visual Studio Code Don't
 
 If you need to highlight HTML code in backtick, install [es6-string-html](https://marketplace.visualstudio.com/items?itemName=Tobermory.es6-string-html) extension on Visual Studio Code and write `/*html*/` before backtick
 ```js
