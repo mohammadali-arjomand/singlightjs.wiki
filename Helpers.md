@@ -167,6 +167,18 @@ class HomePage extends Page {
 }
 ```
 
+# Style
+`this.style` will add (or change) a `<link ... />` code into your `<head></head>` tag
+```js
+this.style("HomeStyle");
+```
+This ↑↑↑ code in JavaScript will creating this ↓↓↓ code in HTML
+```html
+<link rel="stylesheet" href="./Styles/HomeStyle.css" />
+```
+
+> **NOTE** If you have any `<link/>` tag in your HTML codes, will replaced by `this.style` helper 
+
 # Token
 This helper is a simple token manager, it's working with `localStorage` and has 4 method to working
 
