@@ -74,6 +74,12 @@ In slots, you can pass multiline and HTML data to components, slots are in Inner
     <li>Authors</li>
 </sl-Header>
 ```
+Or use Template builder
+```html
+<sl-Header>
+    <li sl-for="navItem of this.navList">{{ navItem }}</li>
+</sl-Header>
+```
 Then get slot in the component
 ```js
 export default function Header() {
