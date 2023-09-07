@@ -52,6 +52,10 @@ For add a event you must use `sl-on` as a tag attribute by `sl-on="EVENT:CODE"` 
 ```html
 <button sl-on="click:alert('hi there!')">Show Alert</button>
 ```
+You can get event with `$`
+```html
+<button sl-on="click: alert($.shiftKey ? 'Shift' : 'No Shift')">Show Alert</button>
+```
 
 # Route
 For add a route link you must use `sl-route` as a tag attribute. You have 2 methods to use `sl-route`
