@@ -58,6 +58,7 @@ You can get event with `$`
 ```
 
 # Style
+soon ...
 
 # Route
 For add a route link you must use `sl-route` as a tag attribute. You have 2 methods to use `sl-route`
