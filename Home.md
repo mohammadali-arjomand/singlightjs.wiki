@@ -4,7 +4,7 @@
 
 SinglightJs is a light-weight, open-source, free, powerful and easy-to-use JavaScript library for creating SPAs
 
-- **LightWeight:** SinglightJs minified file is less than `7KB`
+- **LightWeight:** SinglightJs minified file is less than `8KB`
 - **OpenSource:** SinglightJs codes published in [GitHub](https://github.com/mohammadali-arjomand/singlightjs) under MIT license
 - **Free:** SinglightJs is for free :)
 - **Powerful:** SinglightJs has many features like Router, Accessor, Component, Template Builder, etc.
