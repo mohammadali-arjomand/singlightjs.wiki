@@ -57,6 +57,8 @@ You can get event with `$`
 <button sl-on="click: alert($.shiftKey ? 'Shift' : 'No Shift')">Show Alert</button>
 ```
 
+# Style
+
 # Route
 For add a route link you must use `sl-route` as a tag attribute. You have 2 methods to use `sl-route`
 ## Route URL
