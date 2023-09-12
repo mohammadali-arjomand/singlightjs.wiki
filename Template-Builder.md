@@ -55,7 +55,20 @@ You can get event with `$`
 ```
 
 # Style
-soon ...
+You can bind style to elements by `sl-style`
+```js
+export default class HomePage extends Page {
+    h1Styles = {
+        color: "royalblue",
+        fontFamily: "sans-serif"
+    };
+    template() {
+        return `
+            <h1 sl-style="this.h1Styles">Hi, SinglightJs!</h1>
+        `;
+    }
+}
+```
 
 # Route
 For add a route link you must use `sl-route` as a tag attribute. You have 2 methods to use `sl-route`
