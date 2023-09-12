@@ -65,6 +65,12 @@ export default function Header() {
 ```
 > **NOTE** Template builder is not avalible is components
 
+# Binding
+You can bind variables to components with adding `:` before props name
+```html
+<sl-Header :title="this.title"></sl-Header>
+```
+
 # Slots
 In slots, you can pass multiline and HTML data to components, slots are in InnerTag
 ```html
