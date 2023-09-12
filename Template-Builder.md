@@ -37,16 +37,6 @@ And you can use `key : value` syntax for get index of object and value
 </ul>
 ```
 
-# Template
-Template must used as a tag attribute, it's very like `this.load` helper. by using `sl-template` a template will load in tag inner
-```html
-<template id="header">
-    My Header
-</template>
-...
-<div sl-template="header"></div>
-```
-
 # Event (on)
 For add a event you must use `sl-on` as a tag attribute by `sl-on="EVENT:CODE"` syntax
 ```html
