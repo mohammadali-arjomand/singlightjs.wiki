@@ -1,5 +1,6 @@
 Accessors are checker for access to routes
 
+# Create Accessor
 First, make a accessor via `singlighter`
 ```bash
 node singlighter make:accessor UserAgentAccessor
@@ -15,19 +16,32 @@ export default function UserAgentAccessor() {
 }
 ```
 
-Now i need to register accessor in route, import accessor in `~/Scripts/Router.js`
+Now i need to register accessor in the manager, import accessor in `~/Scripts/Accessors/Manager.js`
 ```js
-import UserAgentAccessor from './Accessors/UserAgentAccessor.js';
+import UserAgentAccessor from './UserAgentAccessor.js';
 ```
-Then pass accessor to route
+Then register it
 ```js
-router.addRoute("/", HomePage, null, UserAgentAccessor);
+export default {
+    UserAgentAccessor
+};
 ```
 
-# MultiAccessors
-For using MultiAccessors, write code like this syntax
+# Use Accessor
+For using accessors, write accessor name without `Accessor` to fourth router parameter
 ```js
-router.addRoute("/", HomePage, null, () => UserAgentAccessor && IpAccessor);
+router.addRoute("/", HomePage, null, "UserAgent");
 ```
+And you can more than 1 accessors
+```js
+router.addRoute("/", HomePage, null, "UserAgent,Ip,Auth");
+// or
+router.addRoute("/", HomePage, null, ["UserAgent", "Ip", "Auth"]);
+```
+
+> **NOTICE** The old usage method also is available
+> ```js
+> router.addRoute("/", HomePage, null, () => false);
+> ```
 
 > **IMPORTANT** SinglightJs is a front-end framework and accessors working on front-end, so **DON'T** use SinglightJs-Accessors for very important things
