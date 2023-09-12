@@ -13,6 +13,13 @@ For add conditions, you must use `sl-if` as a tag attribute
 <p sl-if="1 == 1.0">Condition is true!</p>
 <p sl-if="this.age >= 18">Condition is true!</p>
 ```
+And you can use `sl-else` as `else` and `sl-elif` as `else if`
+```html
+<p sl-if="this.counter == 0">it's zero</p>
+<p sl-elif="this.counter == 5">it's five</p>
+<p sl-elif="this.counter == 10">it's ten</p>
+<p sl-else>it's not zero or five or ten, it's {{ this.counter }}</p>
+```
 
 # Display
 Display is same if, difference is that, in if, when condition is `false`, tag will remove from DOM, but in display, tag will hidden
