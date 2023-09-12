@@ -30,35 +30,6 @@ class HomePage extends Page {
 }
 ```
 
-# Load
-This helper load a template from DOM
-
-For example, if you want set this HTML code as `template`
-```html
-<h1>Hello, SinglightJs</h1>
-```
-A method is write it as plain text in `template`
-```js
-class HomePage extends Page {
-    template() {
-        return "<h1>Hello, SinglightJs</h1>";
-    }
-}
-```
-But you can write it as HTML to DOM and load it by id with `load` helper
-```html
-<template id="home">
-    <h1>Hello, SinglightJs</h1>
-</template>
-```
-```js
-class HomePage extends Page {
-    template() {
-        return this.load("home");
-    }
-}
-```
-
 # Refresh
 This helper refresh the page (Don't reload browser, render page again)
 ```js
