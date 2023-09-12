@@ -64,7 +64,7 @@ export default class HomePage extends Page {
     };
     template() {
         return `
-            <h1 sl-style="this.h1Styles">Hi, SinglightJs!</h1>
+            <h1 sl-style="this.h1Styles">Hi there</h1>
         `;
     }
 }
